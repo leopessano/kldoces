@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KL Doces - Doces</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/natal.css">
+    <link rel="stylesheet" href="css/cart.css" />
+    <script src="js/cart.js"></script>
+    <script src="js/disponibilidade.js"></script>
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+<style>
+    .btdoces {
+        text-decoration: underline;
+        text-underline-offset: 5px;
+    }
+    .btNatal {
+      color: rgb(10, 173, 10);
+      font-weight: 600;
+    }
+    .btNatal:hover {
+      color: rgb(210, 20, 20);
+    }
+</style>
+<body>
+    <header>
+        <h1><img id="cupcakeLogo" src="img/cupcake.png" alt="Cupcake em desenho"><span class="kl">KL</span> DOCES & GELATOS</h1>
+        <p>um docinho para os dias amargos</p>
+        <nav>
+            <a href="index.html">Início</a>
+            <a class="btdoces btNatal" href="natal.html">🎄Natal</a>
+            <a href="doces.html">Doces</a>
+            <a href="gelatos.html">Gelatos</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="pagina-doces">
+            <h1>Destaques para a ceia de Natal perfeita</h1>
+                
+            <h2>Tortas Grandes</h2>
+            <picture class="doces">
+                <img src="img/tortasNatal/tortaMorango.jpg" alt="Torta limão">
+                <p>Torta: Morango - R$50,00</p>
+                <button class="btn-pedir" data-name="Torta - Limão" data-price="50.00">Pedir agora</button>
+            <button class="btn-encomendar" data-name="Torta - Limão" data-price="50.00">Encomendar</button>
+            </picture>           
+            <picture class="doces">
+                <img src="img/tortasNatal/tortaLimao.jpeg" alt="Torta brigadeiro">
+                <p>Torta: Limão - R$45,00</p>
+                <button class="btn-pedir" data-name="Torta - Brigadeiro" data-price="45.00">Pedir agora</button>
+            <button class="btn-encomendar" data-name="Torta - Brigadeiro" data-price="45.00">Encomendar</button>
+            </picture>
+            </picture>
+            <picture class="doces">
+                <img src="img/tortasNatal/tortaBombom.jpeg" alt="Torta sensação">
+                <p>Torta: Bombom - R$50,00</p>
+                <button class="btn-pedir" data-name="Torta - Sensação" data-price="50.00">Pedir agora</button>
+            <button class="btn-encomendar" data-name="Torta - Sensação" data-price="50.00">Encomendar</button>
+            </picture>
+            <picture class="doces">
+                <img src="img/tortasNatal/tortaMaracuja.jpeg" alt="Torta bolachinha">
+                <p>Torta: Maracujá - R$50,00</p>
+                <button class="btn-pedir" data-name="Torta - Bolachinha e Morango" data-price="50.00">Pedir agora</button>
+            <button class="btn-encomendar" data-name="Torta - Bolachinha e Morango" data-price="50.00">Encomendar</button>
+            </picture>            
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright© 2026 - Criado com amor por Leonardo Pessano e Karen Bandeira</p>       
+    </footer>
+</body>
+</html>
